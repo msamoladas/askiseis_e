@@ -1,0 +1,50 @@
+<!-- Διαδραστικές ασκήσεις – Μάθημα 1: Ο αλγόριθμος του Καίσαρα (Πληροφορική Ε΄ Δημοτικού). Αντίγραψε όλο το αρχείο στη σελίδα σου. CSS και JS περιορίζονται στο .pl-ws -->
+<div class="pl-ws" id="pl1">
+<style>
+.pl-ws{--c:#1d5fa6;--l:#eaf2fb;max-width:760px;margin:0 auto;font:18px/1.6 "Trebuchet MS","Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:#1c2530}
+.pl-ws *{box-sizing:border-box}
+.pl-ws .hero{display:flex;align-items:center;gap:1em;background:linear-gradient(120deg,#d9ecff,#fff3c4);border-radius:18px;padding:.8em 1.2em;margin:0 0 1em}
+.pl-ws .hero .em{font-size:3em;line-height:1}
+.pl-ws .hero h1{margin:0;font-size:1.5em;color:var(--c);line-height:1.25}
+.pl-ws .hero p{margin:.2em 0 0}
+.pl-ws .note{background:#fff7dc;border:1px solid #e6cf7a;border-radius:14px;padding:.6em .9em;margin:1em 0}
+.pl-ws .ex{--a:#d6452b;border:3px solid var(--a);border-radius:18px;padding:.3em 1em .8em;background:#fff;margin:1.1em 0}
+.pl-ws .ex.c1{--a:#1d7fc4}.pl-ws .ex.c2{--a:#2e9a5b}.pl-ws .ex.c3{--a:#8e44ad}.pl-ws .ex.c4{--a:#b36b00}.pl-ws .ex.c5{--a:#c2358a}
+.pl-ws .ex h3{margin:.6em 0 .3em;color:var(--a);font-size:1.1em}
+.pl-ws ol,.pl-ws ul{margin:.4em 0;padding-left:1.4em}
+.pl-ws li{margin:.6em 0}
+.pl-ws ul.n{list-style:none;padding:0}
+.pl-ws .g{display:inline-block;margin-left:.4em}
+.pl-ws .mc{display:block;margin:.3em 0 .4em}
+.pl-ws button,.pl-ws select,.pl-ws input.t{font:inherit;border:2px solid #9bb3cf;border-radius:999px;background:#fff;color:inherit;padding:.2em .9em;margin:.15em .3em .15em 0;cursor:pointer}
+.pl-ws input.t{cursor:text;width:11em;border-radius:12px}
+.pl-ws button:hover{filter:brightness(.95)}
+.pl-ws button:focus-visible,.pl-ws select:focus-visible,.pl-ws input:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.pl-ws .sel{background:#e0efff;border-color:#1d7fc4}
+.pl-ws .ok{background:#c8ecd3!important;border-color:#2e7d4f!important}
+.pl-ws .bad{background:#f8d0d0!important;border-color:#c0392b!important}
+.pl-ws .bar{position:sticky;bottom:0;background:#f0f8ff;border:2px solid var(--c);border-radius:16px;padding:.6em .8em;margin:1.5em 0}
+.pl-ws .bar button{background:var(--c);color:#fff;border-color:var(--c);font-weight:600}
+.pl-ws .sc{font-weight:700;margin-left:.5em}
+.pl-ws code{background:var(--l);padding:.05em .4em;border-radius:4px}
+.pl-ws .bank{background:var(--l);border-radius:12px;padding:.3em .8em;margin:.4em 0}
+</style>
+<div class="hero"><div class="em" aria-hidden="true">🏛️</div><div><h1>Μάθημα 1ο: Ο αλγόριθμος του Καίσαρα</h1><p>Κρυπτογράφηση με τη μέθοδο του Καίσαρα και η έννοια της μεταβλητής.</p></div></div>
+<div class="note"><b>🌟 Οδηγίες:</b> Διάλεξε τις απαντήσεις σου σε όλες τις ασκήσεις και μετά πάτα «Έλεγχος» στο τέλος. Τα σωστά γίνονται <span class="ok" style="padding:0 .4em">πράσινα</span> και τα λάθη <span class="bad" style="padding:0 .4em">κόκκινα</span>. Μπορείς να αλλάξεις τις απαντήσεις σου και να ξαναπατήσεις «Έλεγχος».</div>
+<div class="ex c0"><h3>✅ Άσκηση 1. Σωστό (Σ) ή Λάθος (Λ);</h3><ol><li>Κρυπτογραφούμε τα μηνύματα ώστε, αν κάποιος τα υποκλέψει, να μην μπορεί να τα διαβάσει.<span class="g" data-a="Σ"><button type="button" data-v="Σ">Σ</button><button type="button" data-v="Λ">Λ</button></span></li><li>Η μέθοδος του Καίσαρα είναι μέθοδος αντικατάστασης: αντικαθιστά κάθε χαρακτήρα με έναν άλλο.<span class="g" data-a="Σ"><button type="button" data-v="Σ">Σ</button><button type="button" data-v="Λ">Λ</button></span></li><li>Ο αριθμός των θέσεων που μετακινούμαστε στο αλφάβητο λέγεται μετατόπιση.<span class="g" data-a="Σ"><button type="button" data-v="Σ">Σ</button><button type="button" data-v="Λ">Λ</button></span></li><li>Η μέθοδος πήρε το όνομά της από τον Ιούλιο Καίσαρα.<span class="g" data-a="Σ"><button type="button" data-v="Σ">Σ</button><button type="button" data-v="Λ">Λ</button></span></li><li>Στο παράδειγμα του βιβλίου η μετατόπιση είναι 5.<span class="g" data-a="Λ"><button type="button" data-v="Σ">Σ</button><button type="button" data-v="Λ">Λ</button></span></li></ol></div><div class="ex c1"><h3>🧮 Άσκηση 2. Κωδικοποίησε με μετατόπιση 3 (Α→Δ, Β→Ε, Γ→Ζ, Δ→Η, …). Γράψε με κεφαλαία.</h3><ul class="n"><li>ΑΒΓ → <input class="t" type="text" data-a="ΔΕΖ" autocomplete="off" aria-label="Απάντηση"> </li><li>ΝΑΙ → <input class="t" type="text" data-a="ΠΔΜ" autocomplete="off" aria-label="Απάντηση"> </li><li>ΓΑΤΑ → <input class="t" type="text" data-a="ΖΔΧΔ" autocomplete="off" aria-label="Απάντηση"> </li><li>Το γράμμα Ο κωδικοποιείται με το <input class="t" type="text" data-a="Σ" autocomplete="off" aria-label="Απάντηση"> </li></ul></div><div class="ex c2"><h3>🎯 Άσκηση 3. Διάλεξε τη σωστή απάντηση</h3><ol><li>Στο παράδειγμα του βιβλίου, η λέξη ΒΟΗΘΕΙΑ κωδικοποιείται ως…<div class="mc g" data-a="0"><button type="button" data-v="0">ΕΣΚΛΘΜΔ</button><button type="button" data-v="1">ΒΟΗΘΕΙΑ</button><button type="button" data-v="2">ΑΒΓΔΕΖΗ</button></div></li><li>Όταν «σπάμε» ένα μεγάλο πρόβλημα σε μικρότερα, αυτά λέγονται…<div class="mc g" data-a="0"><button type="button" data-v="0">υπο-προβλήματα</button><button type="button" data-v="1">ιοί</button><button type="button" data-v="2">πακέτα</button></div></li><li>Ο αλγόριθμος κρυπτογράφησης διαβάζει χαρακτήρες ως είσοδο, τους κωδικοποιεί και…<div class="mc g" data-a="0"><button type="button" data-v="0">τους εμφανίζει ως έξοδο</button><button type="button" data-v="1">τους σβήνει</button><button type="button" data-v="2">τους τυπώνει πάντα σε χαρτί</button></div></li></ol></div><div class="ex c3"><h3>🔢 Άσκηση 4. Βάλε στη σωστή σειρά τα υπο-προβλήματα της κρυπτογράφησης</h3><ul class="n"><li><select data-a="4" aria-label="Επιλογή"><option value="">…</option><option>1</option><option>2</option><option>3</option><option>4</option></select> Εμφανίζω τον κωδικοποιημένο χαρακτήρα ως έξοδο</li><li><select data-a="3" aria-label="Επιλογή"><option value="">…</option><option>1</option><option>2</option><option>3</option><option>4</option></select> Κωδικοποιώ το γράμμα με τη μέθοδο του Καίσαρα</li><li><select data-a="2" aria-label="Επιλογή"><option value="">…</option><option>1</option><option>2</option><option>3</option><option>4</option></select> Βρίσκω τη θέση του γράμματος στο αλφάβητο</li><li><select data-a="1" aria-label="Επιλογή"><option value="">…</option><option>1</option><option>2</option><option>3</option><option>4</option></select> Διαβάζω χαρακτήρες ως είσοδο</li></ul></div>
+<div class="bar" role="group" aria-label="Έλεγχος ασκήσεων"><button type="button" id="pl1-chk">✅ Έλεγχος</button><button type="button" id="pl1-rst">🔄 Ξανά από την αρχή</button><span class="sc" id="pl1-sc" aria-live="polite"></span></div>
+<script>
+(function(){var R=document.getElementById('pl1'),$=function(s){return R.querySelectorAll(s)},sc=document.getElementById('pl1-sc');
+function nz(s){return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ς/g,'σ').replace(/\s+/g,' ').replace(/[.,;!]+$/,'').trim()}
+R.addEventListener('click',function(e){var b=e.target.closest('.g button');if(!b)return;b.parentNode.querySelectorAll('button').forEach(function(x){x.className=''});b.className='sel'});
+R.addEventListener('change',function(e){if(e.target.tagName=='SELECT')e.target.classList.remove('ok','bad')});
+R.addEventListener('input',function(e){if(e.target.classList.contains('t'))e.target.classList.remove('ok','bad')});
+document.getElementById('pl1-chk').onclick=function(){var t=0,k=0;
+$('.g').forEach(function(g){t++;var s=g.querySelector('button.sel,button.ok,button.bad');if(s){var o=s.dataset.v==g.dataset.a;s.className=o?'ok':'bad';if(o)k++}});
+$('select').forEach(function(s){t++;var o=s.value!==''&&nz(s.value)==nz(s.dataset.a);s.className=o?'ok':'bad';if(o)k++});
+$('input.t').forEach(function(i){t++;var o=i.dataset.a.split('|').some(function(a){return nz(a)==nz(i.value)});i.className='t '+(o?'ok':'bad');if(o)k++});
+sc.textContent='Σωστά: '+k+' από '+t+(k==t?' 🎉 Μπράβο!':'')};
+document.getElementById('pl1-rst').onclick=function(){$('.ok,.bad,.sel').forEach(function(x){x.classList.remove('ok','bad','sel')});$('select').forEach(function(s){s.value=''});$('input.t').forEach(function(i){i.value=''});sc.textContent=''};
+})();
+</script>
+</div>
